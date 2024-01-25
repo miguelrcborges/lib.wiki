@@ -1,4 +1,4 @@
-= Functions
+# Functions
 
 - `SafePointer mem_reserve(usize size)` - Reserves a virtual memory block of length `size`.
 - `SafePointer mem_rescommit(usize size)` - Reserves a virtual memory block of length `size` and maps it to memory.
