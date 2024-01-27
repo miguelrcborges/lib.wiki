@@ -8,6 +8,7 @@ Defines user default types, as well some useful macros.
 - `i8`, `i16`, `i32`, `i64` - signed integers with 8, 16, 32, 64 bits, respectively.
 - `u8`, `u16`, `u32`, `u64` - unsigned integers with 8, 16, 32, 64 bits, respectively.
 - `f32`, `f64` - single and double precision floating points.
+- `usize` - unsigned integer able to represent every address.
 - `bool` - boolean.
 - `uptr` - integer that represents a pointer.
 - `dptr` - integer that represents a pointer difference.
